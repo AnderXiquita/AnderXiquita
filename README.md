@@ -24,11 +24,9 @@
 
 **Fullstack Developer** · Systems Engineering student at Universidad Mariano Gálvez, Guatemala
 
-I build web applications end to end, from database design and APIs to the interfaces people actually use. I care as much about how a system is structured as about how it feels: clean architecture, fast and smooth rendering, and interfaces with their own identity instead of generic templates.
+I enjoy building software end to end, and I like to understand every layer of what I build, from how the data is modeled to how the interface responds. Knowing why something works matters more to me than just getting it to work.
 
-I've worked on a restaurant management platform running in production, across its frontend, backend and database, and built .NET desktop clients that connect web systems with hardware like Bluetooth printers and biometric readers.
-
-Right now I'm going deeper into backend architecture and data, and exploring how AI fits into software engineering as a real engineering discipline: AI-assisted development workflows, and building, deploying and operating ML systems in production.
+I build within an AI-assisted development environment, using AI as a professional engineering tool that speeds up the work without replacing the thinking behind it. In every project I aim for clean architecture, solid backends and interfaces with their own identity.
 
 **Focus areas:** Data Engineering · Cloud · MLOps · Cybersecurity
 
