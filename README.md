@@ -28,7 +28,7 @@ I enjoy building software end to end, and I like to understand every layer of wh
 
 I build using AI as a professional engineering tool that speeds up the work without replacing the thinking behind it. In every project I aim for clean architecture, solid backends and interfaces with their own identity.
 
-**Focus areas:** Data Engineering · Cloud · MLOps · Cybersecurity
+**Focus areas:** Fullstack Development · Data Engineering · Cloud · Cybersecurity
 
 </td>
 <td width="40%" align="center" valign="middle">
